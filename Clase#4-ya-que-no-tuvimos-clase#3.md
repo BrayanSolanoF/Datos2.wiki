@@ -1,4 +1,4 @@
-Continuamos con Heap...
+**Continuamos con Heap...**
 
 Cuando se utiliza la heap debemos tener en cuenta que se debe liberar memoria 
 
