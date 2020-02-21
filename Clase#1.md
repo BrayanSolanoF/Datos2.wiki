@@ -1,4 +1,4 @@
-**Manejo de Memoria **
+**Manejo de memoria**
 
 `Sistema Operativo`
 * Principales funciones del sistema operativo.
