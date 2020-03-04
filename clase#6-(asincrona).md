@@ -1,4 +1,4 @@
-**Void o punto generico**
+> **Void o punto generico**
 
 Que es un puntero?
 
@@ -39,14 +39,14 @@ Veamos un ejemplo de código:
 int main()
 {
 int data = 50;        
-int *int_ptr;          Nota: tanto int_ptr como void_ptr son ambos punteros y ambos pueden apuntar hacia 50 que es
+int *int_ptr;          > Nota: tanto int_ptr como void_ptr son ambos punteros y ambos pueden apuntar hacia 50 que es
 void *void_ptr;              la variable data de tipo entero.
 void_ptr =&data;             Por lo tanto vemos como un puntero de tipo void apunta hacia una variable de tipo int
 int_ptr =(*int)void_ptr;   En esta linea vemos como un puntero de tipo entero(int_ptr) apunta a un valor en el pu-
 cout<<*int_ptr;            ntero void "(*int)void_ptr" esto se llama un operador de casteo en donde tenemos que
 return 0;                  decirle al compilador que tipo de valor esta almacenando el puntero void.
 }                     Para el casting debemos tener el tipo de dato entre parentesis y * después del tipo de dato
-                      por ejemplo (char*) o (float*)
+                      por ejemplo (char*) o (float*)> 
 
 
 
