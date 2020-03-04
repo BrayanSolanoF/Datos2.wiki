@@ -1,1 +1,1 @@
-.
+Esta clase fue sustituida por una conferencia de AI
