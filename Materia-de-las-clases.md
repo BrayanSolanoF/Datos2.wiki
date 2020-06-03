@@ -1,0 +1,425 @@
+**SEMANA1**
+**Clase #1**
+
+**Manejo de memoria**
+
+`Sistema Operativo`
+* Principales funciones del sistema operativo.
+* Software 
+* El sistema operativo se puede ver como el nivel top del hardware
+* Algunas características pueden ser:
+
+-Provee un API para desarrolladores que abstrae los recursos
+-Maneja todos los recursos de la maquina
+-Gestiona los procesos
+-Gestiona la memoria 
+-Gestiona archivos y el disco
+
+* Existen diferentes esquemas o enfoques de como manejar la memoria:
+-Multiprogramación 
+-Memoria Virtual 
+
+* El manejo de memoria es parte del sistema operativo
+
+* Agregar un esquema de manejo de memoria!!!!
+
+* Address spaces: Esto significa que cada programa obtiene una sección de la memoria para el mismo.
+ -Base y registros limitados
+ -Re localización dinamica
+ -Intercambio de multiprogramación 
+
+**Clase#2**
+
+Agregar jerarquia de memoria 
+* -Registros
+* -Cache
+* -memoria principal
+* -Disco Magnetico
+* -Lectores 
+* -Discos Externos
+* -Cintas Magneticas
+CPU Transfiere palabras hacia el Cache y viceversa, luego el Cache transfiere bloques hacia memoria principal y viceversa
+* Multiprogramación: Técnica por la que dos o más procesos pueden alojarse en la memoria principal y ser ejecutados concurrentemente por el procesador o CPU.
+
+Virtual Memory: Cada programa tiene su espacio de memoria 
+
+Cuando los datos no se encuentran en la memoria fisica se da un fallo de pagina de memoria fisica 
+
+Como administrar la memoria a nivel de programación ?
+
+Como es la memoria de un programa estructurada ?
+
+Un programa en ejecución tiene una estructura bien conocida para su memoria 
+
+Stack 
+
+Seccion de la memoria que se comporta de acuerdo al LIFO(Last in first out)
+
+Esta compuesta de un conjunto de una serie de frames y cada frame es una llamada a la función 
+
+Cuando una función es llamada una nueva serie de frames es insertada en la pila 
+
+Cada stack de frames contiene al menos los siguientes elementos:
+Espacio de almacenaje para variables automáticas () para la nueva función llamada
+Los argumentos o parámetros de la llamada de función 
+
+
+Sistemas Operativos de Tanenban. 
+
+
+La pila maneja la memoria 
+
+Cuando una pila frame se saca de la pila todo el almacenamiento es liberado 
+
+Heap 
+
+
+Es una seccion de un proceso de memoria layout
+
+No se administra automáticamente 
+
+Yo como programador debo manejar el heap para:
+allocate memoria 
+Deallocate memoria/Liberar memoria 
+Reasignar memoria 
+
+Como interactuar con el heap 
+
+El lenguaje de Programación provee un API para esto, por ejemplo en C usted tiene:
+MALLOC: Asigna un solo bloquepara demandar memoria 
+CALLOC
+REALLOC
+FREE: Liberar memoria 
+
+
+
+**SEMANA2**
+**Clase#1**
+
+No hubo lecciones 
+
+**Clase#2**
+
+**Continuamos con Heap...**
+
+Cuando se utiliza la heap debemos tener en cuenta que se debe liberar memoria 
+
+-Usar heap si:
+Necesito almacenar grandes bloques de memoria
+Necesito mantener una variable por cierto tiempo
+Necesito crear una estructura que crezca dinamicamente 
+
+-Usar Stack si:
+
+Necesito solo variables pequeñas o de tipos bien conocidos
+Y se que las variables no van a crecer dinámicamente
+
+Agregar cuadro comparativo de heap y stack!!
+
+
+**Punteros**
+
+Almacena una referencia hacia algo, ese algo puede ser una variable(posición en memoria)
+
+Un puntero no guarda un valor, solo señala ese valor
+
+Guarda una referencia hacia otro valor.Esto almacena la dirección de memoria de un valor en memoria.
+
+Un puntero en C/C++ es un tipo de Dato especial:
+* int*
+* double*
+* char*
+
+Cuando un puntero es declarado la memoria es asignada para el mismo.
+
+Cualquier puntero toma la misma cantidad de espacio que un entero
+
+Especificar un tipo para el puntero es dar como una insinuación de el tipo de dato que es apuntado
+
+Un puntero es normalmente usado para tratar con variables en heap pero también puede ser usado en stack
+
+Para asignar un valor de un puntero, necesito usar el operador &
+
+Para obtener el valor apuntado por el puntero se usa el operador *
+
+
+
+**SEMANA3**
+**Clase#1**
+
+Esta clase fue sustituida por una conferencia de AI
+
+
+**Clase#2 (Asincrona)**
+
+> **Void o punto generico**
+
+Que es un puntero?
+
+Un puntero es una variable la cual almacena la dirección de otra variable
+
+Por ejemplo:
+
+Queremos hacer un puntero llamado *ptr el cual va a apuntar a demo
+
+int demo;
+int *ptr;
+
+*ptr =&demo; // Ahora ptr apunta a demo
+
+El puntero *ptr se hace de tipo entero (int) debido a que ptr va a apuntar hacia un dato (variable) de tipo entero
+
+Ahora si queremos hacer otra variable de tipo entero
+
+int var;
+
+*ptr = &var; // Ahora ptr apunta hacia var
+
+Entonces ptr va a poder apuntar ya que es el mismo tipo de dato
+
+Sin embargo si hacemos una variable de tipo float
+
+float gp;
+
+*ptr = &gp; // No es permitido ya que los tipo de datos son diferentes 
+
+
+
+**Pero Void Pointer es una excepción**
+
+Veamos un ejemplo de código:
+
+#include<iostream>
+int main()
+{
+int data = 50;        
+int *int_ptr;         
+void *void_ptr;              
+void_ptr =&data;             
+int_ptr =(*int)void_ptr;  
+cout<<*int_ptr;           
+return 0;                  
+}                     
+
+
+> Nota: tanto int_ptr como void_ptr son ambos punteros y ambos pueden apuntar hacia 50 que es la variable data de tipo entero.
+Por lo tanto vemos como un puntero de tipo void apunta hacia una variable de tipo int
+int_ptr =(*int)void_ptr; En esta linea vemos como un puntero de tipo entero(int_ptr) apunta a un valor en el pu-
+ntero void "(*int)void_ptr" esto se llama un operador de casteo en donde tenemos que decirle al compilador que tipo de valor esta almacenando el puntero void.
+Para el casting debemos tener el tipo de dato entre parentesis y * después del tipo de dato
+Por ejemplo (char*) o (float*)> 
+
+
+**Constructores**
+
+
+Sintaxis de un constructor
+
+class_name()
+{
+//body
+} 
+
+Caracteristicas de los constructores: 
+* Su nombre es igual al de la clase
+* El constructor es llamado cuando un objeto de la clase es creado
+* Si no hay un objeto creado, el constructor no sera llamado.
+* Si existen multiples objetos creados, el constructor sera llamada una vez por cada objeto  
+
+
+**Constructor Copia**
+
+
+Un constructor copia es usado para declarar e inicializar un objeto desde otro objeto.
+  
+
+int main()
+{
+example obj1(50);
+example obj2(obj1); Esta linea es llamada constructor copia
+return 0;      
+}
+
+Otras maneras de representarlo es:
+
+example obj1(50);
+example obj2;
+obj2=obj1; 
+
+
+**Operator Overloading**
+
+Básicamente es la forma de poder agregar objetos a un objeto ya creado
+
+5+5=10 eso si lo reconoce el compilador
+
+obj3 = obj2 + obj1 esto no lo reconoce el compilador 
+
+ 
+Sintaxis 
+
+return type classname::operator  "operator siendo overloaded"
+{
+//body
+}
+ 
+
+Por ejemplo:
+
+demo demo :: operator+(demo)
+{
+//body 
+}
+
+
++(demo) Esto significa que el operador esta siendo overloaded 
+
+Existen dos tipo de operadores:
+
+
+* Unarios: operan con un solo operador como ++ ó --
+
+* Binarios: operan con dos operadores como +, -, * ejemplo: a+b ó a*c
+
+**Code example:**
+
+#include <iostream>
+using namespace std;
+ 
+class Distance {
+   private:
+      int feet;             // 0 to infinite
+      int inches;           // 0 to 12
+      
+   public:
+      // required constructors
+      Distance() {
+         feet = 0;
+         inches = 0;
+      }
+      Distance(int f, int i) {
+         feet = f;
+         inches = i;
+      }
+      
+      // method to display distance
+      void displayDistance() {
+         cout << "F: " << feet << " I:" << inches <<endl;
+      }
+      
+      // overloaded minus (-) operator
+      Distance operator- () {
+         feet = -feet;
+         inches = -inches;
+         return Distance(feet, inches);
+      }
+};
+
+int main() {
+   Distance D1(11, 10), D2(-5, 11);
+ 
+   -D1;                     // apply negation
+   D1.displayDistance();    // display D1
+
+   -D2;                     // apply negation
+   D2.displayDistance();    // display D2
+
+   return 0;
+}
+
+
+**Despues de compilar y ejecutar **
+
+F: -11 I:-10
+F: 5 I:-11
+
+ 
+
+
+**SEMANA4**
+**Clase#1**
+
+Estructura de un programa en c++
+
+Mas características de un puntero
+
+Hay diferentes formas de asignar
+
+
+**Clase#2**
+
+
+Conceptos de little endian and big endian.
+Almacena del bit menos significativo en la posición mas significativa de memoria (big) little al revés.
+
+
+**UML, PATRONES Y CALIDAD DE SOFTWARE**
+
+Un objeto crea paquetes para datos y procedimientos para operar los datos, en OOP se desarrollan conceptos como:
+* Encapsular: No se puede acceder directamente 
+* Metodos
+* Interfaz de objeto
+* Clase: Plantilla que define la implementación del objeto, ademas especifica los atributos e interfaz del objeto
+* Instancia: Instanciar una clase es crear un objeto
+* Herencia: Un objeto que tiene varios hijos y los mismos heredan o pueden accesar a a los datos y operaciones de sus padres, básicamente el hijo hereda todas las características de su padre
+* La idea basica de la herencia es reutilizar código.
+* Clase abstracta: Este tipo de clase no puede ser instancia, es decir no puedo crear objetos con la misma, solo la puedo utilizar para heredar.
+* Overriding method: Es remplazar el metodo original de su padre
+* Overloading:
+* Polimorfismo: Es cuando una clase permite sobreescribir un metodo de la clase padre, es cuando dos clases ejecutan la misma acción de manera diferente.
+
+
+
+**SEMANA5**
+**Clase#1**
+
+Ausencia
+
+
+**Clase#2**
+
+Por que modelar es necesario ?
+
+UML esta compuesto de tres tipos de modelos
+
+* Funcional 
+* Objeto
+* Dinamico
+
+Cada modelo esta compuesto de un conjunto de diagramas
+
+**Modelo Funcional**
+
+Captura el comportamiento de un sistema, subsistema, clases y componentes.
+
+Particiona el sistema en transacciones para que tenga sentido para el usuario.
+
+
+Relaciones para el uso de diagramas en modelo funcional:
+
+
+* Asociación: Comunicación entre el path y el usuario 
+
+* Extensión: Inclusion de comportamiento adicional en la base de caso de uso del cual no se conocía 
+
+* Inclusion: Inclusion de comportamiento adicional para la base de use case que describe de manera explicita la inserción 
+
+* Generalización: Relación entre caso de uso general y caso de uso más especifico.
+
+
+**Caso de uso: INCLUDE**
+
+Incluye los pasos desde un caso de uso hacia otro.
+
+
+
+
+
+
+
+
+
+
+
+
+
