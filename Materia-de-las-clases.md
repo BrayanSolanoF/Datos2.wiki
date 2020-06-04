@@ -1,7 +1,6 @@
-**SEMANA1**
-**Clase #1**
-
 **Manejo de memoria**
+***
+
 
 `Sistema Operativo`
 * Principales funciones del sistema operativo.
@@ -28,9 +27,7 @@
  -Re localización dinamica
  -Intercambio de multiprogramación 
 
-**Clase#2**
-
-Agregar jerarquia de memoria 
+`Agregar jerarquia de memoria` 
 * -Registros
 * -Cache
 * -memoria principal
@@ -38,6 +35,7 @@ Agregar jerarquia de memoria
 * -Lectores 
 * -Discos Externos
 * -Cintas Magneticas
+
 CPU Transfiere palabras hacia el Cache y viceversa, luego el Cache transfiere bloques hacia memoria principal y viceversa
 * Multiprogramación: Técnica por la que dos o más procesos pueden alojarse en la memoria principal y ser ejecutados concurrentemente por el procesador o CPU.
 
@@ -51,7 +49,7 @@ Como es la memoria de un programa estructurada ?
 
 Un programa en ejecución tiene una estructura bien conocida para su memoria 
 
-Stack 
+`Stack `
 
 Seccion de la memoria que se comporta de acuerdo al LIFO(Last in first out)
 
@@ -64,15 +62,14 @@ Espacio de almacenaje para variables automáticas () para la nueva función llam
 Los argumentos o parámetros de la llamada de función 
 
 
-Sistemas Operativos de Tanenban. 
+`Sistemas Operativos de Tanenban. `
 
 
 La pila maneja la memoria 
 
 Cuando una pila frame se saca de la pila todo el almacenamiento es liberado 
 
-Heap 
-
+`Heap `
 
 Es una seccion de un proceso de memoria layout
 
@@ -83,7 +80,7 @@ allocate memoria
 Deallocate memoria/Liberar memoria 
 Reasignar memoria 
 
-Como interactuar con el heap 
+Como interactuar con heap 
 
 El lenguaje de Programación provee un API para esto, por ejemplo en C usted tiene:
 MALLOC: Asigna un solo bloquepara demandar memoria 
@@ -91,28 +88,17 @@ CALLOC
 REALLOC
 FREE: Liberar memoria 
 
-
-
-**SEMANA2**
-**Clase#1**
-
-No hubo lecciones 
-
-**Clase#2**
-
-**Continuamos con Heap...**
-
 Cuando se utiliza la heap debemos tener en cuenta que se debe liberar memoria 
 
 -Usar heap si:
-Necesito almacenar grandes bloques de memoria
-Necesito mantener una variable por cierto tiempo
-Necesito crear una estructura que crezca dinamicamente 
+* Necesito almacenar grandes bloques de memoria
+* Necesito mantener una variable por cierto tiempo
+* Necesito crear una estructura que crezca dinamicamente 
 
 -Usar Stack si:
 
-Necesito solo variables pequeñas o de tipos bien conocidos
-Y se que las variables no van a crecer dinámicamente
+* Necesito solo variables pequeñas o de tipos bien conocidos
+* Y se que las variables no van a crecer dinámicamente
 
 Agregar cuadro comparativo de heap y stack!!
 
@@ -142,15 +128,6 @@ Para asignar un valor de un puntero, necesito usar el operador &
 
 Para obtener el valor apuntado por el puntero se usa el operador *
 
-
-
-**SEMANA3**
-**Clase#1**
-
-Esta clase fue sustituida por una conferencia de AI
-
-
-**Clase#2 (Asincrona)**
 
 > **Void o punto generico**
 
@@ -333,21 +310,12 @@ int main() {
 F: -11 I:-10
 F: 5 I:-11
 
- 
-
-
-**SEMANA4**
-**Clase#1**
 
 Estructura de un programa en c++
 
 Mas características de un puntero
 
 Hay diferentes formas de asignar
-
-
-**Clase#2**
-
 
 Conceptos de little endian and big endian.
 Almacena del bit menos significativo en la posición mas significativa de memoria (big) little al revés.
@@ -367,16 +335,6 @@ Un objeto crea paquetes para datos y procedimientos para operar los datos, en OO
 * Overriding method: Es remplazar el metodo original de su padre
 * Overloading:
 * Polimorfismo: Es cuando una clase permite sobreescribir un metodo de la clase padre, es cuando dos clases ejecutan la misma acción de manera diferente.
-
-
-
-**SEMANA5**
-**Clase#1**
-
-Ausencia
-
-
-**Clase#2**
 
 Por que modelar es necesario ?
 
