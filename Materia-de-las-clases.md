@@ -428,17 +428,68 @@ Cada modelo esta compuesto de un conjunto de diagramas
 ![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/CasosDeUso.png)
 
 
+* Además permite remplazar el comportamiento de la base de caso de uso.
 
 
 
+**Modelo Objeto**
+
+* También conocido como vista estatica
+* Este diagrama captura la estructura del objeto, incluye todas las estructuras de datos y las operaciones de datos
+
+`Relaciones para el uso de diagramas en modelo objeto:`
+
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/CasosDeUsoModeloObjeto.png)
 
 
 
+**Modelo Dinamico**
+
+* Secuencia de diagramas que son usados para formalizar el comportamiento dinámico de un sistema y visualizar el objeto de comunicación.
 
 
+Patrones de Diseño 
+***
 
 
+Es una regularidad discernible en el mundo o un diseño artificial.
+
+`Patrones de diseño en el contexto POO`
+
+Es una solución reusable general para un problema que ocurre comúnmente con un contexto en diseño de software.
+
+Cada patron tiene los siguientes elementos:
+* Nombre:Describe el patron en una o dos palabras.
+* Problema:Describe cuando se puede aplicar el patron.
+* Solución:Describe los elementos que conforman el diseño, sus relaciones y colaboraciones.
+* Consecuencias:Resultados y compensación de aplicar el patron.
+
+Los patrones pueden se clasificados en propósito y alcance.
+* Propósito: Refleja lo que el patron hace.
+* Alcance: Especifica si el patron aplica para las clases y objetos.
+
+`Categorias:`
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Categorias.png)
 
 
+Patrones Creacionales
+***
+
+Abstraen el proceso de instanciación
+
+Tienen dos enfoques principales:
+* Encapsular el conocimiento sobre una clase en concreto del sistema en uso.
+* Oculta como las instancias de las clases con creadas y puestas juntas.
+
+**Patron de creational Builder**
+
+
+`Aplica cuando:` El algoritmo para crear un objeto complejo debería ser independiente de las partes que conforman el objeto y como están ensambladas.
+`Consecuencias:`
+* Deja variar el producto interno de la representación
+* Aísla el código para la construcción 🏗  y representación 
+* Da un mejor control sobre el proceso de construcción
+
+`Código ejemplo:`
 
 
