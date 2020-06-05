@@ -20,87 +20,71 @@
 
 * El manejo de memoria es parte del sistema operativo
 
-* Agregar un esquema de manejo de memoria!!!!
-
 * Address spaces: Esto significa que cada programa obtiene una sección de la memoria para el mismo.
  -Base y registros limitados
  -Re localización dinamica
  -Intercambio de multiprogramación 
 
-`Agregar jerarquia de memoria` 
-* -Registros
-* -Cache
-* -memoria principal
-* -Disco Magnetico
+**Jerarquia de memoria**
+* -Registros: Rápidos pero limitado
+* -Cache: Espacio limitado
+* -Memoria principal
+* -Disco Magnetico: CD-ROM, CD-RW,  DVD-RW, DVD-RAM
 * -Lectores 
 * -Discos Externos
-* -Cintas Magneticas
+* -Cintas Magnéticas: No se usan solo en centros antiguos.
 
-CPU Transfiere palabras hacia el Cache y viceversa, luego el Cache transfiere bloques hacia memoria principal y viceversa
-* Multiprogramación: Técnica por la que dos o más procesos pueden alojarse en la memoria principal y ser ejecutados concurrentemente por el procesador o CPU.
+`CPU`
+Transfiere palabras hacia el Cache y viceversa, luego el Cache transfiere bloques hacia memoria principal y viceversa
 
-Virtual Memory: Cada programa tiene su espacio de memoria 
+`Multiprogramación`
+Técnica por la que dos o más procesos pueden alojarse en la memoria principal y ser ejecutados concurrentemente por el procesador o CPU.
 
-Cuando los datos no se encuentran en la memoria fisica se da un fallo de pagina de memoria fisica 
+`Virtual Memory`
+* Cada programa tiene su espacio de memoria 
+* Cuando los datos no se encuentran en la memoria fisica se da un fallo de pagina de memoria fisica 
+* Un programa en ejecución tiene una estructura bien conocida para su memoria 
 
-Como administrar la memoria a nivel de programación ?
+**Stack**
 
-Como es la memoria de un programa estructurada ?
+* Seccion de la memoria que se comporta de acuerdo al LIFO(Last in first out)
+* Esta compuesta de un conjunto de una serie de frames y cada frame es una llamada a la función 
+* Cuando una función es llamada una nueva serie de frames es insertada en la pila 
+* Cada stack de frames contiene al menos los siguientes elementos:> 
+* Espacio de almacenaje para variables automáticas () para la nueva función llamada
+* Los argumentos o parámetros de la llamada de función 
 
-Un programa en ejecución tiene una estructura bien conocida para su memoria 
-
-`Stack `
-
-Seccion de la memoria que se comporta de acuerdo al LIFO(Last in first out)
-
-Esta compuesta de un conjunto de una serie de frames y cada frame es una llamada a la función 
-
-Cuando una función es llamada una nueva serie de frames es insertada en la pila 
-
-Cada stack de frames contiene al menos los siguientes elementos:
-Espacio de almacenaje para variables automáticas () para la nueva función llamada
-Los argumentos o parámetros de la llamada de función 
-
-
-`Sistemas Operativos de Tanenban. `
-
-
-La pila maneja la memoria 
-
-Cuando una pila frame se saca de la pila todo el almacenamiento es liberado 
+* La pila maneja la memoria
+* Cuando una pila frame se saca de la pila todo el almacenamiento es liberado 
 
 `Heap `
 
-Es una seccion de un proceso de memoria layout
+* Es una seccion de un proceso de memoria layout
+* No se administra automáticamente 
+* Yo como programador debo manejar el heap para:> 
+* Asignar memoria 
+* Desasignar memoria/Liberar memoria 
+* Reasignar memoria 
 
-No se administra automáticamente 
+* Como interactuar con heap > 
 
-Yo como programador debo manejar el heap para:
-allocate memoria 
-Deallocate memoria/Liberar memoria 
-Reasignar memoria 
+* El lenguaje de Programación provee un API para esto, por ejemplo en C usted tiene:> 
+* MALLOC: Asigna un solo bloquepara demandar memoria 
+* CALLOC
+* REALLOC
+* FREE: Liberar memoria 
 
-Como interactuar con heap 
+* Cuando se utiliza Heap debemos tener en cuenta que se debe liberar memoria 
 
-El lenguaje de Programación provee un API para esto, por ejemplo en C usted tiene:
-MALLOC: Asigna un solo bloquepara demandar memoria 
-CALLOC
-REALLOC
-FREE: Liberar memoria 
-
-Cuando se utiliza la heap debemos tener en cuenta que se debe liberar memoria 
-
--Usar heap si:
+* -Usar heap si:> 
 * Necesito almacenar grandes bloques de memoria
 * Necesito mantener una variable por cierto tiempo
 * Necesito crear una estructura que crezca dinamicamente 
 
--Usar Stack si:
+* -Usar Stack si:> 
 
 * Necesito solo variables pequeñas o de tipos bien conocidos
 * Y se que las variables no van a crecer dinámicamente
-
-Agregar cuadro comparativo de heap y stack!!
 
 
 **Punteros**
