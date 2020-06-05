@@ -61,7 +61,7 @@ Técnica por la que dos o más procesos pueden alojarse en la memoria principal 
 
 * Es una seccion de un proceso de memoria layout
 * No se administra automáticamente 
-* Yo como programador debo manejar el heap para:> 
+> Yo como programador debo manejar el heap para:
 * Asignar memoria 
 * Desasignar memoria/Liberar memoria 
 * Reasignar memoria 
