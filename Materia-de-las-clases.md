@@ -677,3 +677,10 @@ Indica el límite superior del tiempo de ejecución de un algoritmo
 * Tiempo logaritmico lineal O(n*logn): un log con un lineal, heap sort, merge sort
 
 * Tiempo cuadrático O(ne2): 2 lineales, busqueda en matriz, quicksort o insertion sort.
+
+
+Búsqueda de Algoritmos
+***
+
+
+
