@@ -66,9 +66,9 @@ Técnica por la que dos o más procesos pueden alojarse en la memoria principal 
 * Desasignar memoria/Liberar memoria 
 * Reasignar memoria 
 
-* Como interactuar con heap > 
+`Como interactuar con heap:`
 
-* El lenguaje de Programación provee un API para esto, por ejemplo en C usted tiene:> 
+> El lenguaje de Programación provee un API para esto, por ejemplo en C usted tiene:
 * MALLOC: Asigna un solo bloquepara demandar memoria 
 * CALLOC
 * REALLOC
@@ -76,79 +76,82 @@ Técnica por la que dos o más procesos pueden alojarse en la memoria principal 
 
 * Cuando se utiliza Heap debemos tener en cuenta que se debe liberar memoria 
 
-* -Usar heap si:> 
+**Ventajas y desventajas de ambos:**
+
+>  -Usar heap si:
 * Necesito almacenar grandes bloques de memoria
 * Necesito mantener una variable por cierto tiempo
 * Necesito crear una estructura que crezca dinamicamente 
 
-* -Usar Stack si:> 
+> -Usar Stack si:
 
 * Necesito solo variables pequeñas o de tipos bien conocidos
 * Y se que las variables no van a crecer dinámicamente
 
 
+
 **Punteros**
 
-Almacena una referencia hacia algo, ese algo puede ser una variable(posición en memoria)
+* Almacena una referencia hacia algo, ese algo puede ser una variable(posición en memoria)
 
-Un puntero no guarda un valor, solo señala ese valor
+* Un puntero no guarda un valor, solo señala ese valor
 
-Guarda una referencia hacia otro valor.Esto almacena la dirección de memoria de un valor en memoria.
+* Guarda una referencia hacia otro valor.Esto almacena la dirección de memoria de un valor en memoria.
 
-Un puntero en C/C++ es un tipo de Dato especial:
+> Un puntero en C/C++ es un tipo de Dato especial:
 * int*
 * double*
 * char*
 
-Cuando un puntero es declarado la memoria es asignada para el mismo.
+* Cuando un puntero es declarado la memoria es asignada para el mismo.
 
-Cualquier puntero toma la misma cantidad de espacio que un entero
+* Cualquier puntero toma la misma cantidad de espacio que un entero
 
-Especificar un tipo para el puntero es dar como una insinuación de el tipo de dato que es apuntado
+* Especificar un tipo para el puntero es dar como una insinuación de el tipo de dato que es apuntado
 
-Un puntero es normalmente usado para tratar con variables en heap pero también puede ser usado en stack
+* Un puntero es normalmente usado para tratar con variables en heap pero también puede ser usado en stack
 
-Para asignar un valor de un puntero, necesito usar el operador &
+* Para asignar un valor de un puntero, necesito usar el operador &
 
-Para obtener el valor apuntado por el puntero se usa el operador *
+* Para obtener el valor apuntado por el puntero se usa el operador *
 
 
-> **Void o punto generico**
+**Void o punto generico**
 
-Que es un puntero?
+> Que es un puntero?
 
 Un puntero es una variable la cual almacena la dirección de otra variable
 
-Por ejemplo:
+_Por ejemplo:_
 
 Queremos hacer un puntero llamado *ptr el cual va a apuntar a demo
 
-int demo;
-int *ptr;
+* int demo;
+* int *ptr;
 
-*ptr =&demo; // Ahora ptr apunta a demo
+* *ptr =&demo; // Ahora ptr apunta a demo
 
 El puntero *ptr se hace de tipo entero (int) debido a que ptr va a apuntar hacia un dato (variable) de tipo entero
 
 Ahora si queremos hacer otra variable de tipo entero
 
-int var;
+* int var;
 
-*ptr = &var; // Ahora ptr apunta hacia var
+* *ptr = &var; // Ahora ptr apunta hacia var
 
 Entonces ptr va a poder apuntar ya que es el mismo tipo de dato
 
 Sin embargo si hacemos una variable de tipo float
 
-float gp;
+* float gp;
 
-*ptr = &gp; // No es permitido ya que los tipo de datos son diferentes 
+* *ptr = &gp; // No es permitido ya que los tipo de datos son diferentes 
 
 
 
 **Pero Void Pointer es una excepción**
 
-Veamos un ejemplo de código:
+_Veamos un ejemplo de código:_
 
 #include<iostream>
 int main()
@@ -181,7 +184,7 @@ class_name()
 //body
 } 
 
-Caracteristicas de los constructores: 
+> Caracteristicas de los constructores: 
 * Su nombre es igual al de la clase
 * El constructor es llamado cuando un objeto de la clase es creado
 * Si no hay un objeto creado, el constructor no sera llamado.
@@ -217,7 +220,7 @@ Básicamente es la forma de poder agregar objetos a un objeto ya creado
 obj3 = obj2 + obj1 esto no lo reconoce el compilador 
 
  
-Sintaxis 
+`Sintaxis `
 
 return type classname::operator  "operator siendo overloaded"
 {
@@ -235,14 +238,14 @@ demo demo :: operator+(demo)
 
 +(demo) Esto significa que el operador esta siendo overloaded 
 
-Existen dos tipo de operadores:
+`Existen dos tipo de operadores:`
 
 
 * Unarios: operan con un solo operador como ++ ó --
 
 * Binarios: operan con dos operadores como +, -, * ejemplo: a+b ó a*c
 
-**Code example:**
+_Code example:_
 
 #include <iostream>
 using namespace std;
@@ -289,12 +292,19 @@ int main() {
 }
 
 
-**Despues de compilar y ejecutar **
+_Despues de compilar y ejecutar_ 
 
 F: -11 I:-10
 F: 5 I:-11
 
-
+**Shallow and deep copy**
+**Paso por valor y referencia**
+**Arrays**
+**Void y puntero generico **
+**Comentarios**
+**Clases y objetos1**
+**Clases y objetos1**
+**Clases y objetos1**
 Estructura de un programa en c++
 
 Mas características de un puntero
