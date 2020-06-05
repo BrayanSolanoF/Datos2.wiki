@@ -596,3 +596,84 @@ ISO se divide en cuatro partes:
 ![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/ISO.png)
 
 
+Analysis de algoritmos
+***
+
+Que es un algoritmo ?
+* Un algoritmo es "un conjunto finito de instrucciones precisas para realizar un cálculo o para resolver un problema
+
+Como se representa un algoritmo ?
+
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Representacion%20de%20algoritmo.png)
+
+
+`Características de un algoritmo `
+
+* Preciso: Y con una secuencia clara de pasos. La ejecución del algoritmo varias veces con la misma entrada, debe generar la misma salida.
+* Ser finito: Terminar después de un numero finito de pasos
+* Entrada/Salida: Debe recibir cero o mas entradas y producir alíenos una salida
+* No debe ser ambiguo: Cada paso debe ser claro y tener solo un significado
+* Efectivo: Cada operación debe ser básica y hacer lo que se supone que debe hacer en un tiempo finito.
+
+
+`Eficacia vs Eficiencia`
+
+* La eficacia consiste en hacer la tarea correcta, completar actividades y alcanzar metas.
+* La eficiencia consiste en hacer las cosas de una manera óptima, por ejemplo, hacerlo de la manera más rápida o menos costosa.
+
+
+
+`Eficiencia de un algoritmo`
+
+Hay muchas medidas para la eficiencia de un algoritmo. La mayoría de los comunes son el tiempo y el espacio. Otros incluyen:
+
+* Velocidad de transmisión 
+* Uso temporal del disco
+* Disco de disco a largo plazo
+
+
+`Factores que afectan el tiempo de ejecución de un programa`
+
+* Sistema computacional (CPU, Memoria, Disco)
+* Compilador
+* Lenguaje de programación 
+* Sistema operativo
+* Desarrollador
+
+Como medir la eficiencia de un algoritmo?
+
+*Analisis empírico:Es el acto de ejecutar un programa informático, un conjunto de programas u otras operaciones, con el fin de evaluar el rendimiento relativo de un objeto, normalmente mediante la ejecución de una serie de pruebas estándar y ensayos en su contra. También conocido como benchmark.
+*Analisis teorico de un algoritmo:Es una parte importante de la teoría de la complejidad computacional, que proporciona una estimación teórica de los recursos necesarios de un algoritmo para resolver un problema computacional específico
+
+Por qué analizar un algoritmo?
+
+* Descubrir las características de un algoritmo para evaluar su idoneidad para diversas aplicaciones.
+* Comparar un algoritmo con otros algoritmos para la misma aplicación
+* Clasificar problemas y algoritmos por dificultad
+* Predecir el rendimiento, comparar algoritmos, ajustar parámetros
+
+
+`Instrucciones elementales` 
+* Las instrucciones que siempre tardan el mismo tiempo y esta vez son independientes del tamaño de entrada.
+* No nos importa cuántos ciclos de la instrucción necesita ser ejecutada
+ 
+
+`Instrucciones/Paso contado`
+* Cuenta el número de veces que se ejecuta cada instrucción elemental. Puede ser tedioso calcular toda la función.
+* El objetivo es calcular tres funciones que describan:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Casos.png)
+
+Notación Big O
+***
+Indica el límite superior del tiempo de ejecución de un algoritmo
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/BigO.png)
+
+* Tiempo constante O(1): asignar valor a variable, insertar en array
+
+* Tiempo logaritmico O(logn): for, búsqueda binaria, insertar o eliminar en heap de memoria
+
+* Tiempo lineal O(n): un loop se ejecuta n veces, si las intrucciones dentro es O(1) el del loop es N*O(1)
+
+* Tiempo logaritmico lineal O(n*logn): un log con un lineal, heap sort, merge sort
+
+* Tiempo cuadrático O(ne2): 2 lineales, busqueda en matriz, quicksort o insertion sort.
