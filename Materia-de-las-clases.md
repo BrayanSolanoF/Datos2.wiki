@@ -117,6 +117,8 @@ Técnica por la que dos o más procesos pueden alojarse en la memoria principal 
 
 
 **Void o punto generico**
+***
+
 
 > Que es un puntero?
 
@@ -150,6 +152,8 @@ Sin embargo si hacemos una variable de tipo float
 
 
 **Pero Void Pointer es una excepción**
+***
+
 
 _Veamos un ejemplo de código:_
 
@@ -175,7 +179,7 @@ Por ejemplo (char*) o (float*)>
 
 
 **Constructores**
-
+***
 
 Sintaxis de un constructor
 
@@ -192,6 +196,7 @@ class_name()
 
 
 **Constructor Copia**
+***
 
 
 Un constructor copia es usado para declarar e inicializar un objeto desde otro objeto.
@@ -212,6 +217,8 @@ obj2=obj1;
 
 
 **Operator Overloading**
+***
+
 
 Básicamente es la forma de poder agregar objetos a un objeto ya creado
 
@@ -298,16 +305,41 @@ F: -11 I:-10
 F: 5 I:-11
 
 **Shallow and deep copy**
-**Paso por valor y referencia**
-**Arrays**
-**Void y puntero generico **
-**Comentarios**
-**Clases y objetos1**
-**Clases y objetos1**
-**Clases y objetos1**
-Estructura de un programa en c++
+***
 
-Mas características de un puntero
+**Paso por valor y referencia**
+***
+
+**Arrays**
+***
+
+**Void y puntero generico **
+***
+
+**Comentarios**
+***
+
+**Clases y objetos1**
+***
+
+**Clases y objetos2**
+***
+
+**Clases y objetos3**
+***
+
+**Clases y objetos4**
+***
+
+**Clases y objetos5**
+***
+
+**Estructura de un programa en c++**
+
+* Se utiliza _include_ para incluir código de otros archivos y _namespace_ para incluir funciones.
+
+**Mas características de un puntero**
+
 
 Hay diferentes formas de asignar
 
