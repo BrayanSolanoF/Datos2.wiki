@@ -335,36 +335,81 @@ F: 5 I:-11
 ***
 
 **Estructura de un programa en c++**
+***
+
 
 * Se utiliza _include_ para incluir código de otros archivos y _namespace_ para incluir funciones.
 
-**Mas características de un puntero**
+
+**Conceptos de Little endian and Big endian.**
+***
+
+`Big Endian:`
+
+* Este formato que puede parecer una forma más "natural" de escritura es utilizado por procesadores usados en máquinas Apple entre otras.
+* Los datos 13 y "trece" expresados en hexadecimal son 0x3133 y 0x74726563650d0a, pues bien escritos como datos de 2 bytes en formato Big Endian quedan:
+
+_0x31 0x33 y 0x74 0x72 0x65 0x63 0x65 0x0d 0x0a_
+
+`Little Endian`
+* Este formato es adoptado por la mayoría de procesadores Intel.
+
+* Los mismos datos hexadecimales de antes escritos como datos de 2 bytes en formato Little Endian quedan:
+
+_0x33 0x31 y 0x0a 0x0d 0x65 0x63 0x65 0x72 0x74_
+
+**OOP**
+***
 
 
-Hay diferentes formas de asignar
+`Objeto`
+Un objeto crea paquetes para datos y procedimientos para operar los datos
 
-Conceptos de little endian and big endian.
-Almacena del bit menos significativo en la posición mas significativa de memoria (big) little al revés.
+`Encapsular` 
+Es un estado interno de un objeto de encontrarse encapsulado
 
+`Metodos y atributos`
+Procedimientos que son llamados métodos y operados en los datos de los objetos
 
-**UML, PATRONES Y CALIDAD DE SOFTWARE**
+`Interfaz de objeto`
+* Puede ser el nombre de un método
+* Parametros
+* Valores retornados que son llamados la asignación de un metodo
 
-Un objeto crea paquetes para datos y procedimientos para operar los datos, en OOP se desarrollan conceptos como:
-* Encapsular: No se puede acceder directamente 
-* Metodos
-* Interfaz de objeto
-* Clase: Plantilla que define la implementación del objeto, ademas especifica los atributos e interfaz del objeto
-* Instancia: Instanciar una clase es crear un objeto
-* Herencia: Un objeto que tiene varios hijos y los mismos heredan o pueden accesar a a los datos y operaciones de sus padres, básicamente el hijo hereda todas las características de su padre
+`Clase` 
+Plantilla que define la implementación del objeto, ademas especifica los atributos e interfaz del objeto
+
+`Instancia` 
+* Instanciar una clase es crear un objeto
+* Cuando una instancia es creada se localiza en la memoria de un objeto y se asocia a los métodos de esta memoria
+
+`Herencia`
+* Un objeto que tiene varios hijos y los mismos heredan o pueden accesar a a los datos y operaciones de sus padres, básicamente el hijo hereda todas las características de su padre
 * La idea basica de la herencia es reutilizar código.
-* Clase abstracta: Este tipo de clase no puede ser instancia, es decir no puedo crear objetos con la misma, solo la puedo utilizar para heredar.
-* Overriding method: Es remplazar el metodo original de su padre
-* Overloading:
-* Polimorfismo: Es cuando una clase permite sobreescribir un metodo de la clase padre, es cuando dos clases ejecutan la misma acción de manera diferente.
 
-Por que modelar es necesario ?
+`Clase abstracta`
+Este tipo de clase no puede ser instancia, es decir no puedo crear objetos con la misma, solo la puedo utilizar para heredar.
 
-UML esta compuesto de tres tipos de modelos
+`Overriding method` 
+Es remplazar el método original de su padre
+
+`Overloading`
+Significa que una clase puede tener mas de un metodo con el mismo nombre pero con diferentes parámetros o valores de retorno
+
+`Polimorfismo` Es cuando una clase permite sobreescribir un método de la clase padre, es cuando dos clases ejecutan la misma acción de manera diferente.
+
+**Unified Modeling Language (UML)**
+***
+
+`Por qué modelar es necesario ?`
+
+* Comunica la estructura deseada y comportamiento de un sistema
+* Visualiza y controla la arquitectura de un sistema
+* Demuestra como un sistema esta construido 
+* 
+
+
+`UML esta compuesto de tres tipos de modelos`
 
 * Funcional 
 * Objeto
@@ -374,26 +419,15 @@ Cada modelo esta compuesto de un conjunto de diagramas
 
 **Modelo Funcional**
 
-Captura el comportamiento de un sistema, subsistema, clases y componentes.
+* Captura el comportamiento de un sistema, subsistema, clases y componentes.
 
-Particiona el sistema en transacciones para que tenga sentido para el usuario.
-
-
-Relaciones para el uso de diagramas en modelo funcional:
+* Particiona el sistema en transacciones para que tenga sentido para el usuario.
 
 
-* Asociación: Comunicación entre el path y el usuario 
-
-* Extensión: Inclusion de comportamiento adicional en la base de caso de uso del cual no se conocía 
-
-* Inclusion: Inclusion de comportamiento adicional para la base de use case que describe de manera explicita la inserción 
-
-* Generalización: Relación entre caso de uso general y caso de uso más especifico.
+`Relaciones para el uso de diagramas en modelo funcional:`
 
 
-**Caso de uso: INCLUDE**
 
-Incluye los pasos desde un caso de uso hacia otro.
 
 
 
