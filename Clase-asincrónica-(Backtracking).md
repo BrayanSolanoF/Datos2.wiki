@@ -3,7 +3,10 @@ Backtracking
 
 * Ejercicio de la mochila, el cual se utiliza para hacer combinaciones, donde se deben meter elementos en una mochila con un peso máximo, estos elementos tienen un peso y un beneficio definido.
 * Se debe obtener la mejor combinación que más beneficio nos dé y que no sobrepase el peso de la mochila. 
-_Se desarrolla el problema mediante tres métodos:_
+
+Se desarrolla el problema mediante tres métodos:
+***
+
 
 **1.Recursividad**
 
