@@ -492,4 +492,107 @@ Tienen dos enfoques principales:
 
 `Código ejemplo:`
 
+[Builder in C++](https://refactoring.guru/design-patterns/builder/cpp/example)
+
+Patrones Estructurales
+***
+
+* Se refieren a como las clases y objetos están compuestos para formar estructuras extensas.
+
+* Además describen las formas para componer un objeto y realizar nuevas funcionalidades
+
+**Patron estructural Facade**
+
+`Proposito:` Proporciona una interfaz unificada a un conjunto de interfaces en un <br>subsistema. Facade define una interfaz de nivel superior que facilita el uso del subsistema.
+
+`Aplica cuando:` 
+* Se quiere proveer una interfaz simple de un sistema complejo.
+* Hay muchas dependencias entre los clientes y las clases de implementación. Facade desvincula el 
+subsistema de los clientes.
+`Consecuencias:` 
+* Protege al cliente de los componentes del subsistema, 
+haciendo el subsistema más fácil de usar
+* Promueve el acoplamiento débil entre clientes y subsistemas.
+
+`Código ejemplo:`
+[Facade in C++](https://refactoring.guru/design-patterns/facade/cpp/example)
+
+
+**Patron estructural Adapter**
+
+`Propósito:` Convierta la interfaz de una clase en otra interfaz que el cliente espera. Adapter permite que las clases trabajen juntas que de otro modo no podrían estar a causa de interfaces incompatibles.
+
+`Aplica cuando:` 
+* Desea utilizar una clase existente y su interfaz no coincide con la que necesita.
+* Desea crear una clase reutilizable que coopere con clases no relacionadas o imprevistas, es decir, clases que no tienen necesariamente interfaces compatibles.
+
+`Consecuencias de Adapter en una clase:` No funcionará cuando queremos adaptar una clase y todas sus 
+subclases
+
+`Consecuencias de Adapter en un objeto:` El adaptador también puede agregar funcionalidad a todos los 
+adaptees (todas las subclases) a la vez.
+
+`Código ejemplo:`
+
+[Adapter in C++](https://refactoring.guru/design-patterns/adapter/cpp/example)
+
+Patrones de comportamiento
+***
+
+* Se ocupan de los algoritmos y la asignación de responsabilidades entre objetos
+* Describir los patrones de comunicación entre clases u objetos
+
+
+**Patron de diseño Observer**
+
+
+`Propósito:` Defina una dependencia de uno a varios entre objetos así que cuando un objeto cambia de estado, todos sus dependientes se notifican y actualizan automáticamente.
+`Aplica cuando:` 
+* Una abstracciones tiene dos aspectos: uno depende del otro
+* Un cambio en un objeto requiere cambiar otros y no sabes cuántos más son
+`Consecuencias:`
+* Actualizaciones inesperadas: los observadores no tienen conocimiento de la presencia de los demás, no saben el costo de cada cambio para el sistema general
+
+`Código ejemplo:` 
+[Observer in C++](https://refactoring.guru/design-patterns/observer/cpp/example)
+
+Calidad de producto de software
+***
+
+La calidad de software se refiere a dos cosas diferentes:
+* Calidad en el proceso de creación de software
+* Calidad en el producto de software
+
+
+`Que es QA?`
+
+Aseguramiento de calidad
+
+El aseguramiento de la calidad es un conjunto de actividades destinadas a garantizar que el proceso de desarrollo o mantenimiento sea adecuado para garantizar que un sistema cumpla sus objetivos
+
+`Que es QC?`
+
+Control de calidad
+
+El control de calidad es un conjunto de actividades diseñadas 
+para evaluar un producto de trabajo desarrollado
+
+`Que es testing ?`
+
+Las pruebas son una de las actividades de control de calidad.Es el proceso de ejecutar un sistema con la intención de encontrar defectos.
+
+
+`Que es calidad ?`
+
+ISO define la calidad como el grado en que un conjunto de características inherentes cumplen los requerimientos.
+
+
+ISO se divide en cuatro partes:
+* Modelo de calidad
+* Metricas internas: Interno está relacionado con la estructura del software, la arquitectura, el código: atributos estáticos
+* Metricas externas: Externo está relacionado con cómo se comporta el software bajo ciertas circunstancias
+* Calidad del uso de métricas
+
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/ISO.png)
+
 
