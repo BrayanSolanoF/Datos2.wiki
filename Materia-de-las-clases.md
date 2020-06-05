@@ -313,7 +313,7 @@ F: 5 I:-11
 **Arrays**
 ***
 
-**Void y puntero generico **
+**Void y puntero generico**
 ***
 
 **Comentarios**
