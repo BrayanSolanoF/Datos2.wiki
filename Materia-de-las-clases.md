@@ -425,6 +425,7 @@ Cada modelo esta compuesto de un conjunto de diagramas
 
 
 `Relaciones para el uso de diagramas en modelo funcional:`
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/CasosDeUso.png)
 
 
 
