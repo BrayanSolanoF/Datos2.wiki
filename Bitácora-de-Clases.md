@@ -6,6 +6,9 @@
 
 **Clase#2 14/02/2020**
 * Se continua con administración de memoria
+* Memoria Virtual
+* Se inicia con Stack
+* Se inicia con Heap
 ***
 
 **Clase#3 19/02/2020**
@@ -18,11 +21,22 @@
 * Se inicia con Punteros
 ***
 **Clase#5 26/02/2020**
-* Se asiste a una charla como sustitución de la clase
+* Esta clase fue sustituida por una conferencia de AI
 ***
 **Clase#6 28/02/2020**
-* Se realiza clase asíncrona
-* Se asignan videos para clase asíncrona 
+* (Clase asincrona)
+> Se envian videos de los siguientes temas:
+* Void o puntero genérico
+* Constructors
+* Overloading
+* Unary operator overloading
+* Binary operator overloading
+* Shallow and deep copy
+* Paso por valor y por referencia
+* Arrays
+* Void o puntero genérico
+* Comentarios
+* Clases y objetos
 ***
 **Clase#7 04/03/2020**
 * Continuacion de Punteros
