@@ -712,9 +712,9 @@ Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selec
 * `Búsqueda de primera amplitud:`
 > * Basada en la búsqueda de grafos
 > * Es ineficiente
-* Búsqueda de primera distancia
-La búsqueda de primera distancia asume la misma distancia entre movimientos verticales, horizontales y diagonales.
-* A*
+`* Búsqueda de primera distancia:`
+> * La búsqueda de primera distancia asume la misma distancia entre movimientos verticales, horizontales y diagonales.
+* `A*`
  
 > * Es precisa
 > * Rapida
