@@ -693,7 +693,31 @@ _Metodo Folding_
 _Collisions_
 * Las colisiones son prácticamente inevitables
 * Se da en llaves con mas de un indice
-`Cómo lidiar con las colisiones??`
+
+**Cómo lidiar con las colisiones??**
+
+`Pathfinding`
+* Encuentra el camino más corto entre dos puntos
+* Es basado en el algoritmo de Dijkstra
+
+`Tipos de Pathfinding`
+_Forma simple_
+* Es cuando no hay obstáculos
+_Rebote aleatorio_
+* Es como la forma simple pero con obstáculos 
+_Seguimiento de objetos_
+* Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selecciona una pared y rodea el obstáculo hasta que tengas un camino para ir directamente al objeto.
+_Búsqueda de primera amplitud_
+* Basada en la búsqueda de grafos
+* Es ineficiente
+_Búsqueda de primera distancia_
+* La búsqueda de primera distancia asume la misma distancia entre movimientos verticales, horizontales y diagonales.
+_A*_
+* Es precisa
+* Rapida
+* Una de las más comunes en programación de juegos
+* aplicación:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/A*.png)
 
 Backtracking
 ***
