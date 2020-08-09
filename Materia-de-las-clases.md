@@ -759,8 +759,10 @@ Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selec
 * También llamados algoritmos de aproximación 
 * Ejemplos de algoritmos Heuristicos:
 > * Algoritmos Genéticos
-> > Los algoritmos genéticos (GA) son algoritmos de búsqueda heurística adaptativa basados ​​en las ideas evolutivas de la selección natural y la genética.
-  
+*  Los algoritmos genéticos (GA) son algoritmos de búsqueda heurística adaptativa basados ​​en las ideas evolutivas de la selección natural y la genética.
+* Representan una explotación inteligente de una búsqueda aleatoria utilizada para resolver problemas de optimización.
+* Abarca definiciones como:  
+** Population: Grupo de todos los individuos
 > * Algoritmos Greedy
 
 > `Algoritmos Probabilisticos`
