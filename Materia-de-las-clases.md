@@ -701,18 +701,20 @@ _Collisions_
 * Es basado en el algoritmo de Dijkstra
 
 `Tipos de Pathfinding`
-_Forma simple_
+***
+
+`Forma simple`
 * Es cuando no hay obstáculos
-_Rebote aleatorio_
+`Rebote aleatorio`
 * Es como la forma simple pero con obstáculos 
-_Seguimiento de objetos_
+`Seguimiento de objetos`
 * Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selecciona una pared y rodea el obstáculo hasta que tengas un camino para ir directamente al objeto.
-_Búsqueda de primera amplitud_
+`Búsqueda de primera amplitud`
 * Basada en la búsqueda de grafos
 * Es ineficiente
-_Búsqueda de primera distancia_
+`Búsqueda de primera distancia`
 * La búsqueda de primera distancia asume la misma distancia entre movimientos verticales, horizontales y diagonales.
-_A*_
+`A*`
 * Es precisa
 * Rapida
 * Una de las más comunes en programación de juegos
