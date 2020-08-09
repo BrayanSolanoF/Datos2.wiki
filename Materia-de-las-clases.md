@@ -304,41 +304,9 @@ _Despues de compilar y ejecutar_
 F: -11 I:-10
 F: 5 I:-11
 
-**Shallow and deep copy**
-***
-
-**Paso por valor y referencia**
-***
-
-**Arrays**
-***
-
-**Void y puntero generico**
-***
-
-**Comentarios**
-***
-
-**Clases y objetos1**
-***
-
-**Clases y objetos2**
-***
-
-**Clases y objetos3**
-***
-
-**Clases y objetos4**
-***
-
-**Clases y objetos5**
-***
-
-**Estructura de un programa en c++**
-***
 
 
-* Se utiliza _include_ para incluir código de otros archivos y _namespace_ para incluir funciones.
+
 
 
 **Conceptos de Little endian and Big endian.**
@@ -678,6 +646,54 @@ Indica el límite superior del tiempo de ejecución de un algoritmo
 
 * Tiempo cuadrático O(ne2): 2 lineales, busqueda en matriz, quicksort o insertion sort.
 
+
+**Search Algorithms**
+
+`Búsqueda Sequencial`
+
+* Es la búsqueda mas simple
+* Se utiliza para buscar un elemento en una lista
+* Tiene complejidad O(n)
+
+_Ejemplo de código:_
+
+* Con array no ordenado:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/ArrayNoOrdenado.png)
+* Con array ordenado:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/ArrayOrdenado.png)
+
+`Búsqueda Binaria`
+
+* Encuentra un numero en un array ordenado
+* Compara la entrada de un elemento con la mitad del array
+* Si la entrada hace match, retorna el indice de ese elemento
+* Se utiliza con arrays ordenados
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/BinaryCode.png)
+
+`Búsqueda Interpolar`
+* Es una modificación de búsqueda binaria
+* En cada paso trata de calcular donde debería estar el numero
+
+`Hashing`
+* Mapea conjuntos largos de datos a conjuntos pequeños 
+* Es un método de búsqueda rápida
+* Permite encontrar y asignar un indice a un valor de llave
+
+`Funciones Hash`
+_Sustracción Sucesiva_
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/FuncionHash.png)
+_Aritmetica Modular_
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/AritmeticaModular.png)
+_Metodo Mid-Square_
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Mid-Square.png)
+_Metodo Truncation_
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Truncation.png)
+_Metodo Folding_
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Folding.png)
+_Collisions_
+* Las colisiones son prácticamente inevitables
+* Se da en llaves con mas de un indice
+`Cómo lidiar con las colisiones??`
 
 Backtracking
 ***
