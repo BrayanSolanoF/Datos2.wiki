@@ -766,9 +766,26 @@ Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selec
   * Search Space: Todas las posibles soluciones del problema
   * Genome: Colección de cromosomas para un individuo
   * Reproducción: Combinación de genes padres
+  * Mutation: Errores durante la reproducción 
+  * Individuo: Posible solución
+  * Fitness: Función usada para seleccionar los mejores individuos.
+*Representación de una solución:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Genetic.png)
+
 > * Algoritmos Greedy
+  * En algunos casos, no proporciona una solución óptima. 
+  * Puede aproximarse a una solución óptima.
+* Ejemplo:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/GreedyExample.png)
 
 > `Algoritmos Probabilisticos`
+* Algoritmos que utilizan números aleatorios para decidir qué hacer a continuación.
+* Encontrar la solución óptima requiere demasiado tiempo o recursos.
+* Categorias:
+  * Las Vegas: Estos algoritmos siempre producen resultados óptimos.
+  * Monte Carlo: Produce resultados óptimos con alguna probabilidad. 
+* Ejemplos: Hashing, Sorting, Searching.
+
 
 
 Backtracking
