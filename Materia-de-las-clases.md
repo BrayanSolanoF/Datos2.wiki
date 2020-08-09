@@ -703,18 +703,19 @@ _Collisions_
 `Tipos de Pathfinding`
 ***
 
-`Forma simple`> 
-* Es cuando no hay obstáculos
-`Rebote aleatorio`> 
-* Es como la forma simple pero con obstáculos 
-`Seguimiento de objetos`> 
-* Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selecciona una pared y rodea el obstáculo hasta que tengas un camino para ir directamente al objeto.
-`Búsqueda de primera amplitud`> 
-* Basada en la búsqueda de grafos
-* Es ineficiente
-`Búsqueda de primera distancia`> 
-* La búsqueda de primera distancia asume la misma distancia entre movimientos verticales, horizontales y diagonales.
-`A*`> 
+* Forma simple
+Es cuando no hay obstáculos
+* Rebote aleatorio
+Es como la forma simple pero con obstáculos 
+* Seguimiento de objetos
+ Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selecciona una pared y rodea el obstáculo hasta que tengas un camino para ir directamente al objeto.
+* Búsqueda de primera amplitud
+Basada en la búsqueda de grafos
+Es ineficiente
+* Búsqueda de primera distancia
+La búsqueda de primera distancia asume la misma distancia entre movimientos verticales, horizontales y diagonales.
+* A*
+> 
 * Es precisa
 * Rapida
 * Una de las más comunes en programación de juegos
