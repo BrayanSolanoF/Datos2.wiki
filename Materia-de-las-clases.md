@@ -810,27 +810,35 @@ _Hard Disk Drive_
 * RAID 0
   * Conjunto redundante de discos económicos
   * Mejora del rendimiento
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID0.png)
 * RAID 1
   * Reflejando
   * Los datos se escriben de forma idéntica en dos unidades
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID1.png)
 * RAID 2
   * No es comúnmente usado en la practica
   * El bit de paridad se calcula a través del conjunto de bits correspondiente y se almacena en al menos una unidad de paridad.
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID2.png)
 * RAID 3
   * Bandas de nivel de bytes
   * La paridad se calcula en los bytes correspondientes y se almacena en una unidad de paridad dedicada.
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID3.png)
 * RAID 4
   * Rayado a nivel de bloque
   * Es equivalente a Raid 5, con la diferencia de que todos los datos de paridad se almacenan en una única unidad.
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID4.png)
 * RAID 5
   * Proporciona tolerancia a fallos incluso si fallan dos discos
   * Distribuya paridad y datos en todas las unidades.
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID5.png)
 * RAID 6
   * Paridad de distribución doble
   * Tolerancia a fallos hasta discos fallidos
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID6.png)
 * RAID 10
   * Los datos se escriben en franjas en los discos primarios
   * Los discos primarios se han reflejado en los discos secundarios.
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID10.png)
 
 
 Backtracking
