@@ -690,7 +690,7 @@ _Metodo Truncation_
 ![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Truncation.png)
 _Metodo Folding_
 ![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Folding.png)
-_Collisions_
+`Collisions`
 * Las colisiones son prácticamente inevitables
 * Se da en llaves con mas de un indice
 
@@ -721,6 +721,50 @@ Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selec
 > * Una de las más comunes en programación de juegos
 > * aplicación:
 ![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/A*.png)
+
+
+**Diseño de Algoritmos**
+
+`Qué es diseño??`
+* Un plan o dibujo producido para mostrar el aspecto y las funciones de un objeto antes de su construcción.
+
+`Proceso de diseño de algoritmos`
+* Formular el problema con suficiente precisión matemática
+* Diseñar un algoritmo para el problema
+* Analizar el algoritmo para verificar si es correcto y evaluar la eficiencia del algoritmo.
+
+`Tecnicas de diseño de algoritmos`
+* Son muy útiles al evaluar la complejidad inherente de un problema y al formular un algoritmo para resolverlo.
+* Categorías:
+> `Divie y Conquer`
+* Divide: Romper el problema en partes
+* Conquer: Resolver el problema en cada parte _recursivamente_
+* Combinar: Las soluciones de los subproblemas en una sola solución.
+* Ejemplo:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/DivideConquer.png)
+> `Backtracking`
+* Probar y eliminar posibilidades de forma sistemática.
+* Encuentra todas o algunas soluciones.
+* Utilizado ampliamente por lenguajes como Prolog.
+* Ejemplo (Eight Queens Problem) 
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Queens.png)
+> `Programación Dinamica`
+* Características: 
+> * Subestructura optimizada: La solución de un problema de optimización dado se puede encontrar mediante la combinación de soluciones óptimas a sus subproblemas.
+> * Superposición de problema: El espacio de subproblemas debe ser pequeño, tienes que resolver el mismo subproblema una y otra vez.
+* Ejemplo: 
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/Dynamic.png)
+> `Algoritmos Heuristicos`
+* Son algoritmos que encuentran soluciones que garantizan estar cerda de lo mas optimizado
+* También llamados algoritmos de aproximación 
+* Ejemplos de algoritmos Heuristicos:
+> * Algoritmos Genéticos
+> > Los algoritmos genéticos (GA) son algoritmos de búsqueda heurística adaptativa basados ​​en las ideas evolutivas de la selección natural y la genética.
+  
+> * Algoritmos Greedy
+
+> `Algoritmos Probabilisticos`
+
 
 Backtracking
 ***
