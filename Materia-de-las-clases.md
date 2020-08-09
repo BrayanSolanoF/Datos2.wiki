@@ -786,6 +786,51 @@ Básicamente, ve directamente a la meta y cuando encuentres un obstáculo, selec
   * Monte Carlo: Produce resultados óptimos con alguna probabilidad. 
 * Ejemplos: Hashing, Sorting, Searching.
 
+**External Storage Structures**
+
+* Los dispositivos de almacenamiento informático se clasifican normalmente en memoria principal o principal y almacenamiento secundario o periférico.
+* El almacenamiento primario generalmente se refiere a la memoria de acceso aleatorio
+* El almacenamiento secundario se refiere a dispositivos como unidades de disco duro, sdd, USB extraíbles ...
+
+`Cuales son las diferencias entre almacenamiento primario y secundario??`
+
+_Hard Disk Drive_
+
+* A menudo abreviado como disco duro, disco duro o HDD
+* Almacena datos en platos rígidos que giran rápidamente con superficies magnéticas
+* Partes:
+  * Platos: El plato es un disco metálico circular que se monta dentro de una unidad de disco duro.
+  * Pistas: Cada plato se divide en miles de círculos concéntricos.
+  * Sectores: Cada pista se divide en pequeñas unidades llamadas sectores.
+  * Cabezas de lectura y escritura: Interfaz entre el campo magnético donde se almacenan los datos y los componentes electrónicos del   disco duro.
+
+* Tipos:
+  * IDE: Son las siglas de Integrated Drive Electronics y era un término utilizado para diferenciar una nueva tecnología de disco duro.
+  * SCSI: (Interfaz de sistema de computadora pequeña) es un conjunto de estándares para conectar una computadora con un dispositivo.
+* RAID 0
+  * Conjunto redundante de discos económicos
+  * Mejora del rendimiento
+* RAID 1
+  * Reflejando
+  * Los datos se escriben de forma idéntica en dos unidades
+* RAID 2
+  * No es comúnmente usado en la practica
+  * El bit de paridad se calcula a través del conjunto de bits correspondiente y se almacena en al menos una unidad de paridad.
+* RAID 3
+  * Bandas de nivel de bytes
+  * La paridad se calcula en los bytes correspondientes y se almacena en una unidad de paridad dedicada.
+* RAID 4
+  * Rayado a nivel de bloque
+  * Es equivalente a Raid 5, con la diferencia de que todos los datos de paridad se almacenan en una única unidad.
+* RAID 5
+  * Proporciona tolerancia a fallos incluso si fallan dos discos
+  * Distribuya paridad y datos en todas las unidades.
+* RAID 6
+  * Paridad de distribución doble
+  * Tolerancia a fallos hasta discos fallidos
+* RAID 10
+  * Los datos se escriben en franjas en los discos primarios
+  * Los discos primarios se han reflejado en los discos secundarios.
 
 
 Backtracking
