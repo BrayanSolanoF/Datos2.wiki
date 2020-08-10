@@ -840,6 +840,45 @@ _Hard Disk Drive_
   * Los discos primarios se han reflejado en los discos secundarios.
 ![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/RAID10.png)
 
+**File Systems**
+* Al igual que con cualquier otro recurso de la computadora, el sistema operativo proporciona una representación abstracta: Archivos
+* Los archivos son unidades lógicas de información creadas por procesos.
+* Tipos
+  * Ext2, Ext3 (Linux)
+  * NTFS (Windows)
+  * FAT, FAT32 (DOS, Windows)
+  * CDFS (CD Rom)
+* Los programadores utilizan un API para interactuar con el sistema de archivos
+* Tipos de acceso
+  * Secuencial: Se encontraba en sistemas operativos menos recientes.
+  * Random: Introducido con el uso de los discos
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/ACCESO.png)
+
+**Directorios**
+* Archivos especiales que son usados para realizar un seguimiento de los archivos.
+* La forma más simple de un directorio de sistemas es tener un directorio conteniendo todos los archivos.
+
+**Compression Algorithms**
+
+* Lossless compression: Reduce bits identificando y eliminando redundancia estadística.
+* Lossy compression: Reduce bits identificando información innecesaria y removiendo.
+* Arithmetic Coding: Usada en las compresiones anteriores, codifica todo el mensaje en un solo número.
+
+`Lossy Compression`
+* La compresión con pérdida es una compresión en la que se pierde parte de la información de la secuencia del mensaje original.
+* Esto significa que las secuencias originales no se pueden regenerar a partir de la secuencia comprimida.
+
+`Lossless Compression`
+* Reduce bits identificando y eliminando redundancia estadística.
+* Algunos ejemplos son:
+  * Huffman: La idea detrás de la codificación de Huffman es asignar códigos binarios lo más cortos posible a los símbolos que aparecen con mayor frecuencia en los datos y construye un árbol binario, este árbol es usado para asignar códigos a los símbolos de la entrada.
+  > * Compression: 
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/CompressionHuffman.png)
+  > * Decompression:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/DecompressionHuffman.png)
+  * LZ77:
+  * LZ78:
+  * LZW:
 
 Backtracking
 ***
