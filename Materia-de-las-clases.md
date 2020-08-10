@@ -876,7 +876,11 @@ _Hard Disk Drive_
 ![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/CompressionHuffman.png)
   > * Decompression:
 ![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/DecompressionHuffman.png)
-  * LZ77:
+  * LZ77: El principio de este método es utilizar parte de la secuencia de entrada como diccionario, el codificador mantiene una cadena de memoria intermedia (o búfer) llamada "ventana" y mueve los datos ingresados ​​en ella, de derecha a izquierda, como si estuvieran codificando símbolos.
+  > * Compression:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/LZ77Compression.png)
+  > * Decompression:
+![](https://github.com/BrayanSolanoF/Datos2/blob/master/ImagenesPortafolio/LZ77Decompression.png)
   * LZ78:
   * LZW:
 
